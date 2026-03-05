@@ -3,7 +3,20 @@
   "version": "0.1.0",
   "private": true,
   "homepage": "https://aswini8989.github.io/portfollio-maniya",
-  ...
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "react": "...",
+    "react-dom": "...",
+    "react-scripts": "..."
+  },
+  "devDependencies": {
+    "typescript": "..."
+  }
 },
 {
   "name": "vite_react_shadcn_ts",
