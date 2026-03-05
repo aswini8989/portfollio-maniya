@@ -1,4 +1,11 @@
 {
+  "name": "portfollio-maniya",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "https://aswini8989.github.io/portfollio-maniya",
+  ...
+},
+{
   "name": "vite_react_shadcn_ts",
   "private": true,
   "version": "0.0.0",
