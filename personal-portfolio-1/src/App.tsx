@@ -15,7 +15,8 @@ const App = () => (
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter>
+        {/* Add basename so routes work correctly on GitHub Pages */}
+        <BrowserRouter basename="/portfollio-maniya">
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="*" element={<NotFound />} />
